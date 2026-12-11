@@ -1,0 +1,8 @@
+{
+  "name": "TPP Academy — Liquid Glass",
+  "description": "Bản xem thử làm mới giao diện TPP Academy theo phong cách liquid glass, sử dụng nội dung trang chủ hiện có.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
