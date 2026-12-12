@@ -42,6 +42,8 @@ test('HTTP server serves index.html, styles.css, app.js, and handles missing/dis
     assert.match(homeText, /class="hero-metrics"/);
     assert.match(homeText, /id="why-tpp"/);
     assert.match(homeText, /10 năm phát triển giáo dục/);
+    assert.equal((homeText.match(/class="cap-num"/g) || []).length, 4);
+    assert.equal((homeText.match(/class="cap-icon"/g) || []).length, 0);
     assert.doesNotMatch(homeText, /class="hero-intro"/);
     assert.doesNotMatch(homeText, /class="stats"/);
 
